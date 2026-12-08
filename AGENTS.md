@@ -99,6 +99,7 @@ Performance targets to keep in mind when touching the parser or LSP server:
 ### Code Comments
 
 - Do NOT write code comments unless explicitly permitted by the user.
+- Docstrings on public APIs are exempt from this rule and are allowed.
 - Let the code speak for itself; let tests document the behavior.
 - Code = How, Tests = What, Commit messages = Why.
 
