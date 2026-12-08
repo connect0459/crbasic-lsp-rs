@@ -104,15 +104,7 @@ Performance targets to keep in mind when touching the parser or LSP server:
 
 ## Git Conventions
 
-### Format
-
-```text
-<type>(<scope>): <subject>
-
-<body>
-
-<footer>
-```
+- Follow [Conventional Commits](https://www.conventionalcommits.org/).
 
 ### Types
 
@@ -136,23 +128,3 @@ Scope is optional; use the crate or area name when the change targets a specific
 ### Type vs. Scope Precedence
 
 The type vocabulary above mixes two axes: an **impact axis** (`feat`, `fix`, `perf`, `refactor` — the SemVer-relevant effect of a change) and a **domain axis** (`docs`, `style`, `test`, `chore`, `ci`, `tidy` — a layer with no runtime/SemVer effect). When a change is fully contained within a domain, use that domain as `type` (e.g. `docs: fix typo`); do not use it as `scope` on an impact-axis type (avoid `fix(docs): ...`). `scope` sub-divides whatever `type` already established (e.g. `feat(parser)`); it is not a substitute classification axis.
-
-### Subject Line
-
-- Use the imperative mood: "add", "fix", "remove" — not "added" or "adds".
-- 72 characters max.
-- No trailing period.
-
-### Body (optional)
-
-- Explain **why**, not what — the diff already shows what changed.
-- Leave one blank line between subject and body.
-
-### Footer (optional)
-
-- `BREAKING CHANGE: <description>` for breaking changes.
-- `Closes <https://github.com/owner/repo/issues/123>` to link issues.
-
-### Branch naming
-
-`feat/xxx`, `fix/xxx`, `docs/xxx`.
